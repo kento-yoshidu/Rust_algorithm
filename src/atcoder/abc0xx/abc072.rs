@@ -1,4 +1,4 @@
-pub mod a_sandglass2;
-pub mod b_odd_string;
-pub mod c_together;
-pub mod d_derangement;
+pub mod a;
+pub mod b;
+pub mod c;
+pub mod d;
