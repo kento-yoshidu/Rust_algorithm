@@ -21,6 +21,7 @@ pub mod a25;
 pub mod a26_prime_check;
 pub mod a27_calculate_gcd;
 pub mod a28_blackboard;
+pub mod a31;
 pub mod a36_travel;
 pub mod a37_travel_2;
 pub mod a38_black_company_1;
