@@ -72,3 +72,4 @@ pub mod abc470;
 pub mod abc471;
 pub mod abc472;
 pub mod abc473;
+pub mod abc474;
