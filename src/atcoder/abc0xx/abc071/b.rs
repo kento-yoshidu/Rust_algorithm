@@ -3,12 +3,14 @@
 use itertools::Itertools;
 
 fn run(s: &str) -> String {
-    ('a'..='z').find(|c| {
-        !s.chars().contains(c)
-    })
-    .map(|c| {
-        c.to_string()
-    }).unwrap_or(String::from("None"))
+    ('a'..='z')
+        .find(|c| {
+            !s.chars().contains(c)
+        })
+        .map(|c| {
+            c.to_string()
+        })
+        .unwrap_or(String::from("None"))
 }
 
 #[cfg(test)]
@@ -18,7 +20,7 @@ mod tests {
     struct TestCase(&'static str, &'static str);
 
     #[test]
-    fn test() {
+    fn abc071_b() {
         let tests = [
             TestCase("atcoderregularcontest", "b"),
             TestCase("abcdefghijklmnopqrstuvwxyz", "None"),
