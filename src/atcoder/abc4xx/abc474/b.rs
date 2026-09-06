@@ -17,7 +17,7 @@ mod tests {
     struct TestCase(usize, Vec<usize>, &'static str);
 
     #[test]
-    fn abc473_a() {
+    fn abc474_b() {
         let tests = [
             TestCase(25, vec![1, 6, 5, 7, 8, 10, 2, 4, 3, 9, 15, 17, 12, 11, 19, 20, 18, 13, 14, 16, 21, 23, 24, 22, 25], "Yes"),
             TestCase(11, vec![11, 10, 7, 2, 1, 5, 6, 4, 8, 9, 3], "No"),

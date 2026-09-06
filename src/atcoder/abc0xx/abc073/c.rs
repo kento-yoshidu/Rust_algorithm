@@ -9,7 +9,7 @@ fn run(_n: usize, a: Vec<usize>) -> usize {
         *hash_map.entry(num).or_insert(0) += 1;
     }
 
-    hash_map.iter()
+    hash_map.into_iter()
         .filter(|h| {
             h.1 % 2 != 0
         })
@@ -23,7 +23,7 @@ mod tests {
     struct TestCase(usize, Vec<usize>, usize);
 
     #[test]
-    fn test() {
+    fn abc073_c() {
         let tests = [
             TestCase(3, vec![6, 2, 6], 1),
             TestCase(4, vec![2, 5, 5, 2], 0),
