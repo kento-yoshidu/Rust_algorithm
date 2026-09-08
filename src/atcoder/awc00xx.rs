@@ -49,6 +49,7 @@ pub mod awc0048;
 pub mod awc0049;
 pub mod awc0050;
 pub mod awc0051;
+pub mod awc0052;
 pub mod awc0075;
 pub mod awc0086;
 pub mod awc0089;

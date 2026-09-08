@@ -1,9 +1,9 @@
 // https://atcoder.jp/contests/abc074/tasks/abc074_b
 
 fn run(_n: usize, k: usize, x: Vec<usize>) -> usize {
-    x.iter()
+    x.into_iter()
         .map(|i| {
-            (i - 0).min(k - i) * 2
+            i.min(k - i) * 2
         })
         .sum()
 }
@@ -15,7 +15,7 @@ mod tests {
     struct TestCase(usize, usize, Vec<usize>, usize);
 
     #[test]
-    fn test() {
+    fn abc074_b() {
         let tests = [
             TestCase(1, 10, vec![2], 4),
             TestCase(2, 9, vec![3, 6], 12),
