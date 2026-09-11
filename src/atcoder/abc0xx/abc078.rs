@@ -1,2 +1,2 @@
-pub mod a_hex;
-pub mod b_isu;
+pub mod a;
+pub mod b;
