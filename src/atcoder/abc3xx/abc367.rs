@@ -1,2 +1,3 @@
-pub mod a_shout_everyday;
-pub mod b_cut_0;
+pub mod a;
+pub mod b;
+pub mod c;

@@ -9,7 +9,11 @@ fn run(n: usize, a: Vec<usize>) -> usize {
 
     (0..n)
         .map(|i| {
-            v[i] * (v[i]-1) * (n - v[i]) / 2
+            if v[i] < 2 {
+                0
+            } else {
+                v[i] * (v[i]-1) * (n - v[i]) / 2
+            }
         })
         .sum()
 }
