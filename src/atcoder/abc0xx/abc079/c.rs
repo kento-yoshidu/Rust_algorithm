@@ -1,7 +1,7 @@
 // https://atcoder.jp/contests/abc079/tasks/abc079_c
 
 fn run(s: &str) -> String {
-    let nums: Vec<i32> = s.chars().map(|c| c.to_digit(10).unwrap() as i32).collect();
+    let nums: Vec<isize> = s.chars().map(|c| c.to_digit(10).unwrap() as isize).collect();
 
     for bit in 0..(1 << 3) {
         let mut ans = Vec::new();
@@ -29,10 +29,18 @@ fn run(s: &str) -> String {
 mod tests {
     use super::*;
 
+    struct TestCase(&'static str, &'static str);
+
     #[test]
-    fn test() {
-        assert_eq!(String::from("1+2+2+2=7"), run("1222"));
-        assert_eq!(String::from("0-2+9-0=7"), run("0290"));
-        assert_eq!(String::from("3+2+4-2=7"), run("3242"));
+    fn abc079_c() {
+        let tests = [
+            TestCase("1222", "1+2+2+2=7"),
+            TestCase("0290", "0-2+9-0=7"),
+            TestCase("3242", "3+2+4-2=7"),
+        ];
+
+        for TestCase(s, expected) in tests {
+            assert_eq!(run(s), expected);
+        }
     }
 }
