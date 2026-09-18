@@ -2,9 +2,11 @@
 
 fn run(s: &str, t: &str) -> &'static str {
     let mut ss: Vec<char> = s.chars().collect();
+
     ss.sort();
 
     let mut tt: Vec<char> = t.chars().collect();
+
     tt.sort();
     tt.reverse();
 
@@ -22,7 +24,7 @@ mod tests {
     struct  TestCase(&'static str, &'static str, &'static str);
 
     #[test]
-    fn test() {
+    fn abc082_b() {
         let tests = [
             TestCase("yx", "axy", "Yes"),
             TestCase("ratcode", "atlas", "Yes"),
