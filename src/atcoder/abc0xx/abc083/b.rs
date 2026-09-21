@@ -49,7 +49,7 @@ mod tests {
     struct TestCase(usize, usize, usize, usize);
 
     #[test]
-    fn test() {
+    fn abc083_b() {
         let tests = [
             TestCase(14, 2, 4, 45),
             TestCase(20, 2, 5, 84),
