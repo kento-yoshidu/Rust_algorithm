@@ -2,9 +2,9 @@
 
 fn run(s: &str) -> &'static str {
     let mut t: Vec<char> = s.chars().collect();
-    
+
     t.sort();
-    
+
     if s.chars().collect::<Vec<char>>() == t {
         "Yes"
     } else {

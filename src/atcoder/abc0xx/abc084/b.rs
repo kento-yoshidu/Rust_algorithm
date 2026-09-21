@@ -7,13 +7,17 @@ fn run(a: usize, _b: usize, s: &str) -> &'static str {
         return "No";
     }
 
-    if c.iter().filter(|&c| {
-        *c == '-'
-    }).count() != 1 {
-        return "No";
-    }
+    let count = c.into_iter()
+        .filter(|&c| {
+            c == '-'
+        })
+        .count();
 
-    "Yes"
+    if count != 1 {
+        "No"
+    } else {
+        "Yes"
+    }
 }
 
 #[cfg(test)]
@@ -23,7 +27,7 @@ mod tests {
     struct TestCase(usize, usize, &'static str, &'static str);
 
     #[test]
-    fn test() {
+    fn abc084_b() {
         let tests = [
             TestCase(3, 4, "269-6650", "Yes"),
             TestCase(1, 1, "---", "No"),
