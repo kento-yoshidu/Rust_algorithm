@@ -1,4 +1,4 @@
-pub mod a_already_2018;
-pub mod b_kagami_mochi;
-pub mod c_otoshidama;
-pub mod d_katana_thrower;
+pub mod a;
+pub mod b;
+pub mod c;
+pub mod d;
