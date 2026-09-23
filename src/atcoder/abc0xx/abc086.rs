@@ -1,3 +1,3 @@
-pub mod a_product;
-pub mod b_1_21;
-pub mod c_traveling;
+pub mod a;
+pub mod b;
+pub mod c;
