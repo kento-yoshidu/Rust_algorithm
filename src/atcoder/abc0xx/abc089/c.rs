@@ -32,7 +32,7 @@ mod tests {
     struct TestCase(usize, Vec<&'static str>, usize);
 
     #[test]
-    fn test() {
+    fn abc089_c() {
         let tests = [
             TestCase(5, vec!["MASHIKE", "RUMOI", "OBIRA", "HABORO", "HOROKANAI"], 2),
             TestCase(4, vec!["ZZ", "ZZZ", "Z", "ZZZZZZZZZZ"], 0),
