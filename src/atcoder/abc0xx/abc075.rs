@@ -1,3 +1,3 @@
-pub mod a_one_out_of_three;
+pub mod a;
 pub mod b;
 pub mod c;
