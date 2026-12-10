@@ -1,6 +1,6 @@
 // https://atcoder.jp/contests/abc078/tasks/abc078_b
 
-fn run(x: i32, y: i32, z: i32) -> i32 {
+fn run(x: usize, y: usize, z: usize) -> usize {
     (x - z) / (y + z)
 }
 
@@ -8,10 +8,10 @@ fn run(x: i32, y: i32, z: i32) -> i32 {
 mod tests {
     use super::*;
 
-    struct TestCase(i32, i32, i32, i32);
+    struct TestCase(usize, usize, usize, usize);
 
     #[test]
-    fn test () {
+    fn abc078_b() {
         let tests = [
             TestCase(13, 3, 1, 3),
             TestCase(12, 3, 1, 2),
