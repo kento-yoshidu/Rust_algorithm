@@ -16,7 +16,7 @@ pub fn run(n: usize, b: Vec<usize>) -> usize {
             continue;
         }
 
-        for (j, l) in list.iter().enumerate() {
+        for (_j, l) in list.iter().enumerate() {
             if l.contains(&i) {
             }
         }

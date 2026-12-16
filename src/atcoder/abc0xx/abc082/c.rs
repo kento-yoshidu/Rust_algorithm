@@ -3,20 +3,20 @@
 use std::collections::HashMap;
 
 fn run(_n: usize, a: Vec<usize>) -> isize {
-    let mut hash_map = HashMap::new();
+    let mut map = HashMap::new();
 
-    for num in a.iter() {
-        *hash_map.entry(num).or_insert(0) += 1;
+    for num in a.into_iter() {
+        *map.entry(num).or_insert(0) += 1;
     }
 
-    hash_map.iter()
+    map.into_iter()
         .fold(0, |state, (k, v)| {
-            if *v == **k {
+            if v == k {
                 state
-            } else if v > *k {
-                state + (*v as isize - **k as isize).abs()
+            } else if v > k {
+                state + (v as isize - k as isize).abs()
             } else {
-                state + *v as isize
+                state + v as isize
             }
         })
 }
@@ -28,7 +28,7 @@ mod tests {
     struct TestCase(usize, Vec<usize>, isize);
 
     #[test]
-    fn test() {
+    fn abc082_c() {
         let tests = [
             TestCase(4, vec![3, 3, 3, 3], 1),
             TestCase(5, vec![2, 4, 1, 4, 2], 2),
