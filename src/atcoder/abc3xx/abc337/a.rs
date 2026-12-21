@@ -1,25 +1,7 @@
 // https://atcoder.jp/contests/abc337/tasks/abc337_a
 
 fn run(_n: usize, xy: Vec<(usize, usize)>) -> &'static str {
-    let mut t = 0;
-    let mut a = 0;
-
-    for (x, y) in xy {
-        t += x;
-        a += y;
-    }
-
-    if t > a {
-        "Takahashi"
-    } else if a > t {
-        "Aoki"
-    } else {
-        "Draw"
-    }
-}
-
-fn run2(_n: usize, xy: Vec<(usize, usize)>) -> &'static str {
-    let (t, a) = xy.iter()
+    let (t, a) = xy.into_iter()
         .fold((0, 0), |state, (x, y)| {
             (state.0+x, state.1+y)
         });
@@ -48,8 +30,7 @@ mod tests {
         ];
 
         for TestCase(n, xy, expected) in tests {
-            assert_eq!(expected, run(n, xy.clone()));
-            assert_eq!(expected, run2(n, xy));
+            assert_eq!(expected, run(n, xy));
         }
     }
 }
