@@ -1,2 +1,3 @@
-pub mod a_rearranging_abc;
-pub mod b_avoid_rook_attack;
+pub mod a;
+pub mod b;
+pub mod c;
