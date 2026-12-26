@@ -15,7 +15,7 @@ mod tests {
     struct TestCase(usize, usize, &'static str);
 
     #[test]
-    fn test() {
+    fn abc086_a() {
         let tests = [
             TestCase(3, 4, "Even"),
             TestCase(3, 3, "Odd"),

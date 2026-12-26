@@ -1,2 +1,3 @@
-pub mod a_contest_result;
-pub mod b_qual_b;
+pub mod a;
+pub mod b;
+pub mod c;

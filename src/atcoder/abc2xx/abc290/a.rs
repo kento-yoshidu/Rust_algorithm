@@ -1,19 +1,10 @@
 // https://atcoder.jp/contests/abc290/tasks/abc290_a
 
-fn run(_n: usize, m: usize, a: &Vec<usize>, b: &Vec<usize>) -> usize {
-    let mut ans = 0;
-
-    for i in 0..m {
-        ans += a[b[i] - 1]
-    }
-
-    ans
-}
-
-fn run2(_n: usize, _m: usize, a: &Vec<usize>, b: &Vec<usize>) -> usize {
-    b.into_iter().fold(0, |sum, i| {
-        sum + a[i - 1]
-    })
+fn run(_n: usize, _m: usize, a: Vec<usize>, b: Vec<usize>) -> usize {
+    b.into_iter()
+        .fold(0, |sum, i| {
+            sum + a[i - 1]
+        })
 }
 
 #[cfg(test)]
@@ -31,8 +22,7 @@ mod tests {
         ];
 
         for TestCase(n, m, a, b, expected) in tests {
-            assert_eq!(run(n, m, &a, &b), expected);
-            assert_eq!(run2(n, m, &a, &b), expected);
+            assert_eq!(run(n, m, a, b), expected);
         }
     }
 }
