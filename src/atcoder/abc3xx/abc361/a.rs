@@ -1,11 +1,11 @@
 // https://atcoder.jp/contests/abc361/tasks/abc361_a
 
 fn run(_n: usize, k: usize, x: usize, a: Vec<usize>) -> Vec<usize> {
-    let mut vec = a.clone();
+    let mut a = a;
 
-    vec.insert(k, x);
+    a.insert(k, x);
 
-    vec
+    a
 }
 
 #[cfg(test)]
@@ -15,7 +15,7 @@ mod tests {
     struct TestCase(usize, usize, usize, Vec<usize>, Vec<usize>);
 
     #[test]
-    fn test() {
+    fn abc361_a() {
         let tests = [
             TestCase(4, 3, 7, vec![2, 3, 5, 11], vec![2, 3, 5, 7, 11]),
             TestCase(1, 1, 100, vec![100], vec![100, 100]),
