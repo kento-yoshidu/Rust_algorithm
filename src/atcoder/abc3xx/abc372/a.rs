@@ -13,7 +13,7 @@ mod tests {
     struct TestCase(&'static str, &'static str);
 
     #[test]
-    fn test() {
+    fn abc372_a() {
         let tests = [
             TestCase(".v.", "v"),
             TestCase("chokudai", "chokudai"),
